@@ -1,5 +1,5 @@
 local FHK = {}
-FHK.SCRIPT_URL = "https://raw.githubusercontent.com/av4lor/Sirrfrost/refs/heads/main/FrostHop_fixed.lua"
+FHK.SCRIPT_URL = "https://raw.githubusercontent.com/av4lor/Sirrfrost/refs/heads/main/Frosthop"
 FHK.UI_NAME = "FrostHop"
 FHK.VERSION = "v2.0"
 local genv = (getgenv and getgenv()) or _G
